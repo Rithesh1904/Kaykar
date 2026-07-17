@@ -1,0 +1,177 @@
+.page-header {
+  padding: 120px 24px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.story-content h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.story-content p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.owner-badge {
+  padding: 24px;
+  display: inline-flex;
+  border-left: 4px solid var(--accent);
+}
+
+.owner-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.owner-info h3 {
+  font-size: 1.5rem;
+  margin-top: 4px;
+  font-weight: 800;
+}
+
+.story-image-placeholder {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.story-image-placeholder:hover .about-image {
+  transform: scale(1.05);
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px;
+  background: linear-gradient(0deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.6) 60%, transparent 100%);
+  text-align: center;
+  backdrop-filter: blur(8px);
+}
+
+.image-overlay h3 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.image-overlay p {
+  color: var(--accent-dark);
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Values Grid */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.value-card {
+  padding: 40px 30px;
+}
+
+.value-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.icon-primary {
+  color: var(--accent-dark);
+}
+
+.value-card h3 svg {
+  color: var(--accent-dark);
+  flex-shrink: 0;
+}
+
+.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+@media (max-width: 900px) {
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding: 100px 16px 40px;
+  }
+  .story-grid {
+    gap: 32px;
+  }
+  .story-content h2 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+  .story-content p {
+    font-size: 1rem;
+    text-align: justify;
+  }
+  .owner-badge {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    border-left: none;
+    border-top: 4px solid var(--accent);
+  }
+  .story-image-placeholder {
+    height: 300px;
+  }
+  .image-overlay h3 {
+    font-size: 1.5rem;
+  }
+  
+  .value-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+  }
+  
+  .value-card h3 {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

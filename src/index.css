@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Premium Technology Color Palette */
+  --bg-color: transparent;         /* Light cool blue-gray for main background */
+  --bg-secondary: transparent;     /* White for cards and elevated surfaces */
+  --bg-dark: transparent;          /* Deep navy for dark sections/heroes */
+  
+  --text-color: #E2E8F0;       /* Light text for dark backgrounds */
+  --text-muted: #E2E8F0;       /* Light text for dark backgrounds */
+  --text-light: #E2E8F0;       /* Light text for dark backgrounds */
+  
+  --primary: #ffffff;          /* White for primary text */
+  --primary-dark: #e2e8f0;     /* Light gray for primary text */
+  --primary-light: rgba(255, 255, 255, 0.1);
+  
+  --secondary: #e2e8f0;        /* Light gray for secondary text */
+  --accent: #00E5FF;           /* Electric cyan/blue */
+  --accent-dark: #00b8cc;      /* Darker cyan for hover */
+  
+  --border-color: #E2E8F0;     /* Subtle cool gray-blue border */
+  --border-dark: rgba(255, 255, 255, 0.1); 
+  
+  /* Modern Shadows */
+  --shadow-sm: 0 4px 6px -1px rgba(11, 27, 61, 0.05), 0 2px 4px -1px rgba(11, 27, 61, 0.03);
+  --shadow-md: 0 10px 15px -3px rgba(11, 27, 61, 0.08), 0 4px 6px -2px rgba(11, 27, 61, 0.04);
+  --shadow-lg: 0 20px 25px -5px rgba(11, 27, 61, 0.1), 0 10px 10px -5px rgba(11, 27, 61, 0.04);
+  --shadow-accent: 0 8px 20px rgba(0, 229, 255, 0.3);
+  
+  /* Glass and Surfaces */
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.5);
+  --glass-bg-dark: rgba(11, 27, 61, 0.7);
+  --glass-border-dark: rgba(255, 255, 255, 0.1);
+  
+  --font-main: 'Outfit', sans-serif;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: transparent;
+  color: var(--text-color);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+p {
+  color: var(--text-muted);
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+/* Utilities */
+.gradient-text {
+  background: linear-gradient(135deg, var(--secondary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-light {
+  background: linear-gradient(135deg, #ffffff, var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Premium Card System */
+.premium-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  overflow: hidden;
+}
+
+.premium-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(0, 229, 255, 0.3); /* Subtle accent border on hover */
+}
+
+/* Glass Panels */
+.glass-panel {
+  background: transparent;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-dark);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.glass-panel-dark {
+  background: var(--glass-bg-dark);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border-dark);
+  border-radius: 16px;
+  color: #fff;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: var(--accent);
+  color: var(--primary-dark);
+  font-weight: 700;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font-main);
+  box-shadow: var(--shadow-accent);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background: var(--accent-dark);
+  box-shadow: 0 10px 25px rgba(0, 229, 255, 0.5), 0 0 15px rgba(0, 229, 255, 0.3);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: transparent;
+  color: var(--text-color);
+  font-weight: 600;
+  border-radius: 8px;
+  border: 2px solid var(--text-color);
+  cursor: pointer;
+  transition: var(--transition);
+  font-family: var(--font-main);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Specific to dark sections */
+.dark-section .btn-secondary {
+  color: #fff;
+  border-color: #fff;
+}
+
+.dark-section .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Sections */
+.section {
+  padding: 100px 5%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: var(--primary);
+}
+
+/* Text Utilities */
+.text-center { text-align: center; }
+.text-muted { color: var(--text-muted); }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-8 { margin-bottom: 2rem; }
+.mt-8 { margin-top: 2rem; }
+
+/* CCTV & Security Background System */
+
+.security-background {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle light blue-gray background with faint grid and lens shapes */
+.security-background-light {
+  background-color: transparent;
+  background-image: none;
+  background-size: 100% 100%, 100% 100%;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Deep navy background for heroes/dark sections */
+.security-background-dark {
+  background-color: transparent;
+  background-image: none;
+  background-size: 100% 100%, 100% 100%;
+  background-position: center;
+}
+
+/* Abstract camera lens overlay removed by user request */
+
+
