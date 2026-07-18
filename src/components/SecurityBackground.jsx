@@ -1,5 +1,6 @@
 import './SecurityBackground.css';
 import backgroundVideo from '../assets/background.mp4';
+import logo from '../assets/logo.svg';
 
 const SecurityBackground = () => {
   return (
@@ -16,6 +17,9 @@ const SecurityBackground = () => {
           />
         </div>
         <div className="surveillance-overlay"></div>
+        <div className="logo-cover-watermark">
+          <img src={logo} alt="Company Logo" />
+        </div>
       </div>
     </>
   );
