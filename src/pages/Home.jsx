@@ -6,6 +6,8 @@ import './Home.css';
 import cctvImg from '../assets/cctv.png';
 import networkImg from '../assets/network.png';
 import solarCctvImg from '../assets/solar-cctv.png';
+import webDevImg from '../assets/web-dev.png';
+import mobileAppDevImg from '../assets/mobile-app-dev.png';
 
 const AnimatedCounter = ({ endValue, suffix = '', duration = 2.5 }) => {
   const [count, setCount] = useState(0);
@@ -68,14 +70,14 @@ const Home = () => {
       title: "Web Development",
       description: "Custom, responsive websites and web applications designed to elevate your online presence and drive business growth.",
       icon: <Code size={36} className="service-icon" />,
-      image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
+      image: webDevImg,
       features: ["Custom UI/UX", "E-Commerce", "SEO Optimization", "Web Apps"]
     },
     {
       title: "Mobile App Development",
       description: "High-performance iOS and Android applications tailored to your business needs, delivering seamless user experiences.",
       icon: <Smartphone size={36} className="service-icon" />,
-      image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80",
+      image: mobileAppDevImg,
       features: ["iOS & Android", "Cross-Platform", "Intuitive Design", "App Maintenance"]
     }
   ];
